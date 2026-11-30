@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Croffles</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff8f0;
+    color: black;
+}
+
+/* Navigation */
+header {
+    background: black;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #d69a64;
+}
+
+/* Home */
+.home {
+    min-height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=1200");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.home h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.home p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.home button {
+    background: #9b5428;
+    color: white;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Products */
+.products {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.products h1 {
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.product {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-8px);
+}
+
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.product h2 {
+    font-size: 19px;
+    margin: 12px 0;
+}
+
+.price {
+    color: #9b5428;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.order-btn {
+    background: black;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.order-btn:hover {
+    background: #9b5428;
+}
+
+/* About */
+.about {
+    background: #f1e0cf;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about h1 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #444;
+}
+
+.about h2 {
+    margin-top: 25px;
+    color: #9b5428;
+}
+
+/* Footer */
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive */
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 14px;
+    }
+
+    .home h2 {
+        font-size: 32px;
+    }
+
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .product img {
+        height: 130px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<header>
+    <h1>CROFFLES</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#croffles">Croffles</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<!-- Home -->
+<section class="home" id="home">
+    <div>
+        <h2>Welcome to Croffles</h2>
+        <p>Enjoy the Perfect Combination of Croissant and Waffle!</p>
+        <button onclick="document.getElementById('croffles').scrollIntoView()">
+            Explore Croffles
+        </button>
+    </div>
+</section>
+
+<!-- Croffles -->
+<section class="products" id="croffles">
+
+<h1>OUR DELICIOUS CROFFLES</h1>
+
+<div class="product-container">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=500" alt="Chocolate Croffle">
+<h2>Chocolate Croffle</h2>
+<p class="price">₹120</p>
+<button class="order-btn" onclick="order('Chocolate Croffle',120)">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500" alt="Strawberry Croffle">
+<h2>Strawberry Croffle</h2>
+<p class="price">₹130</p>
+<button class="order-btn" onclick="order('Strawberry Croffle',130)">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500" alt="Vanilla Croffle">
+<h2>Vanilla Croffle</h2>
+<p class="price">₹110</p>
+<button class="order-btn" onclick="order('Vanilla Croffle',110)">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=500" alt="Oreo Croffle">
+<h2>Oreo Croffle</h2>
+<p class="price">₹140</p>
+<button class="order-btn" onclick="order('Oreo Croffle',140)">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=500" alt="Nutella Croffle">
+<h2>Nutella Croffle</h2>
+<p class="price">₹150</p>
+<button class="order-btn" onclick="order('Nutella Croffle',150)">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500" alt="Caramel Croffle">
+<h2>Caramel Croffle</h2>
+<p class="price">₹135</p>
+<button class="order-btn" onclick="order('Caramel Croffle',135)">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1511381939415-e44015466834?w=500" alt="Dark Chocolate Croffle">
+<h2>Dark Chocolate Croffle</h2>
+<p class="price">₹160</p>
+<button class="order-btn" onclick="order('Dark Chocolate Croffle',160)">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?w=500" alt="Blueberry Croffle">
+<h2>Blueberry Croffle</h2>
+<p class="price">₹145</p>
+<button class="order-btn" onclick="order('Blueberry Croffle',145)">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500" alt="Honey Croffle">
+<h2>Honey Croffle</h2>
+<p class="price">₹125</p>
+<button class="order-btn" onclick="order('Honey Croffle',125)">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=500" alt="Fruit Croffle">
+<h2>Fruit Croffle</h2>
+<p class="price">₹155</p>
+<button class="order-btn" onclick="order('Fruit Croffle',155)">Order Now</button>
+</div>
+
+</div>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+
+<h1>ABOUT US</h1>
+
+<p>
+Welcome to CROFFLES! We are passionate about serving
+delicious and crispy croffles made with love.
+A croffle is a wonderful combination of a croissant
+and a waffle, creating a crispy outside and a soft,
+tasty inside.
+
+<br><br>
+
+We offer a variety of delicious flavours including
+Chocolate, Strawberry, Vanilla, Oreo, Nutella,
+Caramel, Blueberry and more.
+
+<br><br>
+
+Our goal is to make every bite special and bring
+happiness to our customers with our tasty croffles.
+</p>
+
+<h2>Fresh Taste, Happy Moments!</h2>
+
+</section>
+
+<!-- Footer -->
+<footer>
+<p>© 2026 CROFFLES | All Rights Reserved</p>
+</footer>
+
+<!-- JavaScript -->
+<script>
+function order(name, price) {
+    alert(
+        "Thank you for choosing Croffles! 🍽️\n\n" +
+        "Product: " + name +
+        "\nPrice: ₹" + price +
+        "\n\nYour order has been selected!"
+    );
+}
+</script>
+
+</body>
+</html>
