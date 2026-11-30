@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Croffles</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8f0;
+    margin: 0;
+    padding: 20px;
+}
+
+.products {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.products h1 {
+    color: black;
+    margin-bottom: 30px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.product {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-8px);
+}
+
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.product h2 {
+    color: black;
+    font-size: 19px;
+}
+
+.price {
+    color: #9b5428;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.order-btn {
+    background: black;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.order-btn:hover {
+    background: #9b5428;
+    transform: scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<section class="products">
+
+<h1>CROFFLES</h1>
+
+<div class="product-container">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=500" alt="Chocolate Croffle">
+<h2>Chocolate Croffle</h2>
+<p class="price">₹120</p>
+<button class="order-btn" onclick="order('Chocolate Croffle',120)">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500" alt="Strawberry Croffle">
+<h2>Strawberry Croffle</h2>
+<p class="price">₹130</p>
+<button class="order-btn" onclick="order('Strawberry Croffle',130)">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500" alt="Vanilla Croffle">
+<h2>Vanilla Croffle</h2>
+<p class="price">₹110</p>
+<button class="order-btn" onclick="order('Vanilla Croffle',110)">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=500" alt="Oreo Croffle">
+<h2>Oreo Croffle</h2>
+<p class="price">₹140</p>
+<button class="order-btn" onclick="order('Oreo Croffle',140)">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=500" alt="Nutella Croffle">
+<h2>Nutella Croffle</h2>
+<p class="price">₹150</p>
+<button class="order-btn" onclick="order('Nutella Croffle',150)">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500" alt="Caramel Croffle">
+<h2>Caramel Croffle</h2>
+<p class="price">₹135</p>
+<button class="order-btn" onclick="order('Caramel Croffle',135)">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1511381939415-e44015466834?w=500" alt="Dark Chocolate Croffle">
+<h2>Dark Chocolate Croffle</h2>
+<p class="price">₹160</p>
+<button class="order-btn" onclick="order('Dark Chocolate Croffle',160)">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?w=500" alt="Blueberry Croffle">
+<h2>Blueberry Croffle</h2>
+<p class="price">₹145</p>
+<button class="order-btn" onclick="order('Blueberry Croffle',145)">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500" alt="Honey Croffle">
+<h2>Honey Croffle</h2>
+<p class="price">₹125</p>
+<button class="order-btn" onclick="order('Honey Croffle',125)">Order Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=500" alt="Fruit Croffle">
+<h2>Fruit Croffle</h2>
+<p class="price">₹155</p>
+<button class="order-btn" onclick="order('Fruit Croffle',155)">Order Now</button>
+</div>
+
+</div>
+</section>
+
+<script>
+function order(name, price) {
+    alert(
+        "Thank you for choosing Croffles! 🍽️\n\n" +
+        "Product: " + name +
+        "\nPrice: ₹" + price +
+        "\n\nYour order has been selected!"
+    );
+}
+</script>
+
+</body>
+</html>
